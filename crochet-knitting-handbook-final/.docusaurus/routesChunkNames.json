@@ -42,14 +42,182 @@
       "plugin": "plugin---docusaurus-debugb-38-ad3"
     }
   },
-  "/blog-98b": {
+  "/blog-d94": {
     "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
     "__context": {
       "plugin": "plugin---blog-369-22e"
     },
     "sidebar": "sidebar---blog-814-8ac",
-    "items": [],
+    "items": [
+      {
+        "content": "content---blogc-74-9d1"
+      },
+      {
+        "content": "content---blogb-8-d-777"
+      },
+      {
+        "content": "content---blog-74-a-4b9"
+      }
+    ],
     "__props": "__props---blogc-15-573"
+  },
+  "/blog/archive-182": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "__props": "__props---blog-archivef-81-229"
+  },
+  "/blog/authors-0b7": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-list-page-621-70c",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-authorsef-8-44f"
+  },
+  "/blog/crochet-beginners-guide-f6c": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-crochet-beginners-guidecf-2-59e"
+  },
+  "/blog/easy-crochet-projects-015": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-easy-crochet-projectsba-0-fbb"
+  },
+  "/blog/knitting-for-beginners-144": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-knitting-for-beginnersa-6-a-4f5"
+  },
+  "/blog/tags-287": {
+    "__comp": "__comp---theme-blog-tags-list-page-01-a-d0b",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-tags-3-a-2-fa2"
+  },
+  "/blog/tags/beginners-850": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogc-74-9d1"
+      },
+      {
+        "content": "content---blogb-8-d-777"
+      },
+      {
+        "content": "content---blog-74-a-4b9"
+      }
+    ],
+    "__props": "__props---blog-tags-beginnersbcb-134"
+  },
+  "/blog/tags/crochet-753": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogc-74-9d1"
+      },
+      {
+        "content": "content---blogb-8-d-777"
+      }
+    ],
+    "__props": "__props---blog-tags-crochet-926-d51"
+  },
+  "/blog/tags/getting-started-dfc": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogc-74-9d1"
+      },
+      {
+        "content": "content---blogb-8-d-777"
+      },
+      {
+        "content": "content---blog-74-a-4b9"
+      }
+    ],
+    "__props": "__props---blog-tags-getting-started-7-d-0-417"
+  },
+  "/blog/tags/knitting-67b": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-74-a-4b9"
+      }
+    ],
+    "__props": "__props---blog-tags-knitting-1-d-7-003"
+  },
+  "/blog/tags/projects-123": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogb-8-d-777"
+      }
+    ],
+    "__props": "__props---blog-tags-projects-2-f-8-08d"
+  },
+  "/blog/tags/tutorial-e21": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogc-74-9d1"
+      },
+      {
+        "content": "content---blogb-8-d-777"
+      },
+      {
+        "content": "content---blog-74-a-4b9"
+      }
+    ],
+    "__props": "__props---blog-tags-tutorial-0-ca-703"
   },
   "/markdown-page-53a": {
     "__comp": "__comp---theme-mdx-page-1-f-3-b90",

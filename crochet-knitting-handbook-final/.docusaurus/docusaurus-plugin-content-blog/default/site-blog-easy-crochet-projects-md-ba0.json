@@ -1,0 +1,66 @@
+{
+  "permalink": "/blog/easy-crochet-projects",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/easy-crochet-projects.md",
+  "source": "@site/blog/easy-crochet-projects.md",
+  "title": "10 Easy Crochet Projects for Absolute Beginners (With Step-by-Step Ideas)",
+  "description": "10 beginner-friendly crochet projects to build confidence and create beautiful handmade results with step-by-step ideas.",
+  "date": "2026-12-10T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "crochet",
+      "permalink": "/blog/tags/crochet"
+    },
+    {
+      "inline": true,
+      "label": "projects",
+      "permalink": "/blog/tags/projects"
+    },
+    {
+      "inline": true,
+      "label": "beginners",
+      "permalink": "/blog/tags/beginners"
+    },
+    {
+      "inline": true,
+      "label": "tutorial",
+      "permalink": "/blog/tags/tutorial"
+    },
+    {
+      "inline": true,
+      "label": "getting-started",
+      "permalink": "/blog/tags/getting-started"
+    }
+  ],
+  "readingTime": 3.74,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "farida-bano",
+      "key": null,
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "title": "10 Easy Crochet Projects for Absolute Beginners (With Step-by-Step Ideas)",
+    "date": "2026-12-10",
+    "author": "farida-bano",
+    "tags": [
+      "crochet",
+      "projects",
+      "beginners",
+      "tutorial",
+      "getting-started"
+    ],
+    "description": "10 beginner-friendly crochet projects to build confidence and create beautiful handmade results with step-by-step ideas."
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Crochet Beginners Guide: Your First Steps to Hooking Success",
+    "permalink": "/blog/crochet-beginners-guide"
+  },
+  "nextItem": {
+    "title": "Knitting for Beginners: Everything You Need to Start Your First Knitting Project",
+    "permalink": "/blog/knitting-for-beginners"
+  }
+}

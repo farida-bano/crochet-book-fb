@@ -39,7 +39,67 @@ export default [
   },
   {
     path: '/blog',
-    component: ComponentCreator('/blog', '98b'),
+    component: ComponentCreator('/blog', 'd94'),
+    exact: true
+  },
+  {
+    path: '/blog/archive',
+    component: ComponentCreator('/blog/archive', '182'),
+    exact: true
+  },
+  {
+    path: '/blog/authors',
+    component: ComponentCreator('/blog/authors', '0b7'),
+    exact: true
+  },
+  {
+    path: '/blog/crochet-beginners-guide',
+    component: ComponentCreator('/blog/crochet-beginners-guide', 'f6c'),
+    exact: true
+  },
+  {
+    path: '/blog/easy-crochet-projects',
+    component: ComponentCreator('/blog/easy-crochet-projects', '015'),
+    exact: true
+  },
+  {
+    path: '/blog/knitting-for-beginners',
+    component: ComponentCreator('/blog/knitting-for-beginners', '144'),
+    exact: true
+  },
+  {
+    path: '/blog/tags',
+    component: ComponentCreator('/blog/tags', '287'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/beginners',
+    component: ComponentCreator('/blog/tags/beginners', '850'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/crochet',
+    component: ComponentCreator('/blog/tags/crochet', '753'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/getting-started',
+    component: ComponentCreator('/blog/tags/getting-started', 'dfc'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/knitting',
+    component: ComponentCreator('/blog/tags/knitting', '67b'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/projects',
+    component: ComponentCreator('/blog/tags/projects', '123'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/tutorial',
+    component: ComponentCreator('/blog/tags/tutorial', 'e21'),
     exact: true
   },
   {

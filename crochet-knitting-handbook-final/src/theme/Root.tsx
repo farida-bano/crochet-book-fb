@@ -60,7 +60,7 @@ export default function Root({children}: {children: React.ReactNode}) {
               cursor: 'pointer',
               boxShadow: '0 4px 15px rgba(123, 44, 191, 0.4)',
               display: 'flex',
-              alignItem: 'center',
+              alignItems: 'center',
               gap: '8px',
               transition: 'transform 0.2s'
             }}

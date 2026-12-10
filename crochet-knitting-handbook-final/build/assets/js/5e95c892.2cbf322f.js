@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcrochet_knitting_book=self.webpackChunkcrochet_knitting_book||[]).push([["1668"],{6569(e,r,t){t.r(r),t.d(r,{default:()=>i});var c=t(4848);t(6540);var s=t(4164),n=t(4308),o=t(8287),a=t(2831),u=t(1085);function i(e){return(0,c.jsx)(n.e3,{className:(0,s.A)(o.G.wrapper.docsPages),children:(0,c.jsx)(u.A,{children:(0,a.v)(e.route.routes)})})}}}]);

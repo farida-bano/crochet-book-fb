@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcrochet_knitting_book=self.webpackChunkcrochet_knitting_book||[]).push([["6431"],{9328(t){t.exports=JSON.parse('{"metadata":{"permalink":"/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":3,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

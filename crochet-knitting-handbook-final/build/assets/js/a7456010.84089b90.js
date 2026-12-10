@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcrochet_knitting_book=self.webpackChunkcrochet_knitting_book||[]).push([["3056"],{8552(e){e.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);

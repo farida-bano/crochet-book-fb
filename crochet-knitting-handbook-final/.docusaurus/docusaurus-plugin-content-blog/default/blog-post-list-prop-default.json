@@ -1,4 +1,23 @@
 {
   "title": "Recent posts",
-  "items": []
+  "items": [
+    {
+      "title": "Crochet Beginners Guide: Your First Steps to Hooking Success",
+      "permalink": "/blog/crochet-beginners-guide",
+      "unlisted": false,
+      "date": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "title": "10 Easy Crochet Projects for Absolute Beginners (With Step-by-Step Ideas)",
+      "permalink": "/blog/easy-crochet-projects",
+      "unlisted": false,
+      "date": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "title": "Knitting for Beginners: Everything You Need to Start Your First Knitting Project",
+      "permalink": "/blog/knitting-for-beginners",
+      "unlisted": false,
+      "date": "2026-12-10T00:00:00.000Z"
+    }
+  ]
 }

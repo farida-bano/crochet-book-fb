@@ -1,0 +1,56 @@
+{
+  "permalink": "/blog/crochet-beginners-guide",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/crochet-beginners-guide.md",
+  "source": "@site/blog/crochet-beginners-guide.md",
+  "title": "Crochet Beginners Guide: Your First Steps to Hooking Success",
+  "description": "Everything you need to know to start your crochet journey — from choosing yarn and hooks to your first chain and single crochet stitch.",
+  "date": "2026-12-10T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "crochet",
+      "permalink": "/blog/tags/crochet"
+    },
+    {
+      "inline": true,
+      "label": "beginners",
+      "permalink": "/blog/tags/beginners"
+    },
+    {
+      "inline": true,
+      "label": "tutorial",
+      "permalink": "/blog/tags/tutorial"
+    },
+    {
+      "inline": true,
+      "label": "getting-started",
+      "permalink": "/blog/tags/getting-started"
+    }
+  ],
+  "readingTime": 2.8,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "farida-bano",
+      "key": null,
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "title": "Crochet Beginners Guide: Your First Steps to Hooking Success",
+    "date": "2026-12-10",
+    "author": "farida-bano",
+    "tags": [
+      "crochet",
+      "beginners",
+      "tutorial",
+      "getting-started"
+    ],
+    "description": "Everything you need to know to start your crochet journey — from choosing yarn and hooks to your first chain and single crochet stitch."
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "10 Easy Crochet Projects for Absolute Beginners (With Step-by-Step Ideas)",
+    "permalink": "/blog/easy-crochet-projects"
+  }
+}
