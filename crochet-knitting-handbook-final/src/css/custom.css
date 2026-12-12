@@ -291,3 +291,206 @@ article img {
 a {
   color: var(--ifm-color-primary);
 }
+
+/* =====================================================
+   Modern AI-Era Header / Navbar Styling
+   2027 Era — Glassmorphism, gradients, glow, responsive
+   ===================================================== */
+
+.navbar {
+  background: rgba(250, 248, 245, 0.7) !important;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid rgba(123, 44, 191, 0.15) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.navbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(26, 27, 38, 0.7) !important;
+  border-bottom-color: rgba(199, 125, 255, 0.15) !important;
+}
+
+/* Navbar brand/logo */
+.navbar__brand {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #7b2cbf 0%, #d4a843 60%, #c77dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.5rem;
+  filter: drop-shadow(0 2px 4px rgba(123, 44, 191, 0.25));
+  transition: transform 0.3s ease;
+}
+
+.navbar__brand:hover {
+  transform: scale(1.02);
+}
+
+/* Logo image fallback styling */
+.navbar__logo {
+  width: 34px !important;
+  height: 34px !important;
+  filter: drop-shadow(0 2px 6px rgba(123, 44, 191, 0.4));
+  transition: all 0.3s ease;
+}
+
+.navbar__logo:hover {
+  filter: drop-shadow(0 4px 12px rgba(123, 44, 191, 0.6)) brightness(1.1);
+  transform: rotate(-5deg) scale(1.05);
+}
+
+/* Nav links */
+.navbar__item {
+  margin-left: 1.25rem;
+}
+
+.navbar__link {
+  color: var(--ifm-font-color-base) !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  padding: 0.5rem 1rem !important;
+  border-radius: 10px;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  background: rgba(123, 44, 191, 0.08) !important;
+  color: var(--ifm-color-primary) !important;
+  box-shadow: 0 4px 12px rgba(123, 44, 191, 0.1);
+  transform: translateY(-1px);
+}
+
+[data-theme='dark'] .navbar__link:hover,
+[data-theme='dark'] .navbar__link--active {
+  background: rgba(199, 125, 255, 0.12) !important;
+  color: #c77dff !important;
+  box-shadow: 0 4px 12px rgba(199, 125, 255, 0.15);
+}
+
+/* Social icons row */
+.navbar__link[href*="youtube"],
+.navbar__link[href*="twitter"],
+.navbar__link[href*="facebook"],
+.navbar__link[href*="linkedin"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Mobile hamburger */
+.navbar__toggle {
+  border-radius: 10px !important;
+  padding: 0.6rem !important;
+  border: 1px solid rgba(123, 44, 191, 0.2) !important;
+  background: rgba(255, 255, 255, 0.6) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar__toggle:hover {
+  background: rgba(123, 44, 191, 0.12) !important;
+  border-color: rgba(123, 44, 191, 0.4) !important;
+  transform: scale(1.05);
+}
+
+[data-theme='dark'] .navbar__toggle {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(199, 125, 255, 0.2) !important;
+}
+
+/* Navbar search (if present) */
+.navbar__search {
+  margin-left: 1rem;
+}
+
+.navbar__search button {
+  background: rgba(255, 255, 255, 0.5) !important;
+  border-radius: 10px !important;
+  color: var(--ifm-font-color-base) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar__search button:hover {
+  background: rgba(123, 44, 191, 0.15) !important;
+  color: var(--ifm-color-primary) !important;
+}
+
+/* Mobile drawer overlay */
+.navbar__mobile-sidebar {
+  background: linear-gradient(180deg, #faf8f5 0%, #f3efe6 100%) !important;
+  border-right: 1px solid rgba(123, 44, 191, 0.1) !important;
+}
+
+[data-theme='dark'] .navbar__mobile-sidebar {
+  background: linear-gradient(180deg, #1a1b26 0%, #14151f 100%) !important;
+  border-right-color: rgba(199, 125, 255, 0.1) !important;
+}
+
+.navbar__mobile-sidebar .navbar__link {
+  color: var(--ifm-font-color-base) !important;
+  padding: 1rem !important;
+  border-bottom: 1px solid rgba(123, 44, 191, 0.05) !important;
+}
+
+/* Header scroll effect — subtle shrink */
+.navbar--fixed {
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Animated gradient underline on active links */
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7b2cbf, #d4a843);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar__link:hover::after,
+.navbar__link--active::after {
+  width: 60%;
+}
+
+/* Footer — modern look */
+.footer {
+  border-top: 1px solid rgba(123, 44, 191, 0.1) !important;
+  margin-top: auto;
+}
+
+[data-theme='dark'] .footer {
+  border-top-color: rgba(199, 125, 255, 0.1) !important;
+}
+
+/* Hero section enhancement */
+.hero__title {
+  background: linear-gradient(135deg, #1e293b 0%, #7b2cbf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800 !important;
+  letter-spacing: -1px;
+}
+
+[data-theme='dark'] .hero__title {
+  background: linear-gradient(135deg, #f1f5f9 0%, #c77dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

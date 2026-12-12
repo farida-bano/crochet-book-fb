@@ -5,9 +5,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Crochet & Knitting Stitches Handbook',
-  tagline: 'A chapter-based guide to stitches, techniques & patterns',
-  favicon: 'img/logo.png',
+  title: 'Stitches Handbook',
+  tagline: 'AI-powered crafting guide — Stitches, techniques & patterns for the modern maker',
+  favicon: 'img/logo.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -76,8 +76,11 @@ const config: Config = {
     navbar: {
       title: 'Stitches Handbook',
       logo: {
-        alt: 'Crochet & Knitting Stitches Handbook',
-        src: 'img/logo.png',
+        alt: 'Stitches Handbook by Farida Bano',
+        src: 'img/logo.svg',
+        srcDark: 'img/logo.svg',
+        width: 32,
+        height: 32,
       },
       items: [
         {
@@ -160,7 +163,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Crochet & Knitting Stitches Handbook. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Farida Bano. All rights reserved. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
