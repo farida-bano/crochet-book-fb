@@ -1,0 +1,8 @@
+# Build outputs
+build/
+.docusaurus/
+# Dependencies
+node_modules/
+# IDE
+.vscode/
+*.swp

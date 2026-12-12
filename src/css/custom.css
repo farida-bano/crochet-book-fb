@@ -1,0 +1,496 @@
+/* =====================================================
+   Crochet & Knitting Stitches Handbook — Custom Styles
+   ===================================================== */
+
+/**
+ * Infima Docusaurus CSS variables customization
+ */
+:root {
+  /* Brand Primary: Warm Mulberry / Indigo Yarn */
+  --ifm-color-primary: #7b2cbf;
+  --ifm-color-primary-dark: #6e27ac;
+  --ifm-color-primary-darker: #6825a2;
+  --ifm-color-primary-darkest: #561e86;
+  --ifm-color-primary-light: #8839c8;
+  --ifm-color-primary-lighter: #8f3ecb;
+  --ifm-color-primary-lightest: #a153d4;
+
+  /* Base Typography & Background */
+  --ifm-font-color-base: #2d3748;
+  --ifm-background-color: #faf8f5; /* Warm soft linen/yarn tone */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Sidebar styling */
+  --ifm-sidebar-background-color: #f3efe6;
+  --ifm-menu-color: #4a5568;
+  --ifm-menu-color-active: #7b2cbf;
+  --ifm-menu-color-background-active: rgba(123, 44, 191, 0.12);
+  --ifm-menu-color-background-hover: rgba(123, 44, 191, 0.06);
+
+  /* Custom palette aliases */
+  --primary: #7b2cbf;
+  --primary-light: #9d4edd;
+  --secondary: #8fa0c6;
+  --accent: #d4a843;
+  --muted: #718096;
+  --success: #38a169;
+  --warning: #e96e05;
+}
+
+/* For readability and dark mode adjustments */
+[data-theme='dark'] {
+  --ifm-color-primary: #c77dff;
+  --ifm-color-primary-dark: #b862ff;
+  --ifm-color-primary-darker: #b154ff;
+  --ifm-color-primary-darkest: #9b2bff;
+  --ifm-color-primary-light: #d698ff;
+  --ifm-color-primary-lighter: #dea5ff;
+  --ifm-color-primary-lightest: #f1cbff;
+
+  --ifm-font-color-base: #e2e8f0;
+  --ifm-background-color: #1a1b26;
+  --ifm-sidebar-background-color: #14151f;
+  --ifm-menu-color: #a0aec0;
+  --ifm-menu-color-active: #c77dff;
+  --ifm-menu-color-background-active: rgba(199, 125, 255, 0.2);
+  --ifm-menu-color-background-hover: rgba(199, 125, 255, 0.1);
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Sidebar item custom typography */
+.theme-doc-sidebar-menu .menu__link {
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-doc-sidebar-menu .menu__link--active {
+  font-weight: 700;
+}
+
+/* =====================================================
+   Component: TechniqueCallout (custom admonitions)
+   ===================================================== */
+.callout-tip {
+  background: #e6f7e6;
+  border-left: 4px solid var(--success);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+}
+.callout-note {
+  background: #f3e8ff;
+  border-left: 4px solid var(--primary);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+}
+.callout-warning {
+  background: #fff8e7;
+  border-left: 4px solid var(--warning);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+}
+.callout-info {
+  background: #f3e8ff;
+  border-left: 4px solid var(--primary);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+}
+.callout-icon {
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+.callout-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   Component: StitchDiagram
+   ===================================================== */
+.stitch-diagram {
+  margin: 1.5rem 0;
+}
+.stitch-diagram-title {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-align: center;
+}
+.stitch-diagram svg {
+  margin: 0 auto;
+}
+.stitch-diagram-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.stitch-diagram-notes {
+  margin-top: 0.5rem;
+  padding-left: 1rem;
+}
+.stitch-diagram-notes li {
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+}
+
+/* =====================================================
+   Component: PatternCard
+   ===================================================== */
+.pattern-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  background: #ffffff;
+  transition: box-shadow 0.2s;
+}
+[data-theme='dark'] .pattern-card {
+  background: #242636;
+  border-color: #32354a;
+}
+.pattern-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.pattern-card-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.pattern-badge {
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+.beginner { background: #d1fae5; color: #059669; }
+.intermediate { background: #fef3c7; color: #d97706; }
+.advanced { background: #fee2e2; color: #b91c1c; }
+.pattern-card-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+.pattern-card-desc {
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+.pattern-card-tags {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+}
+.tag {
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+}
+[data-theme='dark'] .tag {
+  background: #32354a;
+  color: #cbd5e1;
+}
+
+/* =====================================================
+   Component: StitchSwatch
+   ===================================================== */
+.stitch-swatch {
+  margin: 1rem 0;
+  text-align: center;
+}
+.stitch-swatch-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.stitch-swatch svg rect {
+  border: 1px solid #ccc;
+}
+
+/* =====================================================
+   Component: AbbreviationTooltip
+   ===================================================== */
+.abbreviation-tooltip {
+  max-width: 800px;
+  margin: 2rem auto;
+  font-size: 0.9rem;
+}
+.tooltip-controls {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.tooltip-controls select,
+.tooltip-controls input {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+}
+.abbreviation-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.abbreviation-table th,
+.abbreviation-table td {
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8rem;
+  text-align: left;
+}
+.abbreviation-table th {
+  background: #f8fafc;
+  font-weight: 600;
+  color: var(--primary);
+}
+.abbreviation-table td code {
+  background: #f1f5f9;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Source Code Pro", monospace;
+}
+.craft-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-left: 0.25rem;
+}
+.craft-crochet { background: #d1fae5; color: #059669; }
+.craft-knitting { background: #fef3c7; color: #d97706; }
+.craft-both { background: #e9d8fd; color: #7c3aed; }
+
+/* =====================================================
+   Tables, images, links in docs
+   ===================================================== */
+td,
+th {
+  padding: 0.5rem;
+}
+/* Markdown document images only — do not affect navbar logo etc */
+.theme-doc-markdown img,
+article img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5rem auto;
+}
+a {
+  color: var(--ifm-color-primary);
+}
+
+/* =====================================================
+   Modern AI-Era Header / Navbar Styling
+   2027 Era — Glassmorphism, gradients, glow, responsive
+   ===================================================== */
+
+.navbar {
+  background: rgba(250, 248, 245, 0.7) !important;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid rgba(123, 44, 191, 0.15) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.navbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(26, 27, 38, 0.7) !important;
+  border-bottom-color: rgba(199, 125, 255, 0.15) !important;
+}
+
+/* Navbar brand/logo */
+.navbar__brand {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #7b2cbf 0%, #d4a843 60%, #c77dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.5rem;
+  filter: drop-shadow(0 2px 4px rgba(123, 44, 191, 0.25));
+  transition: transform 0.3s ease;
+}
+
+.navbar__brand:hover {
+  transform: scale(1.02);
+}
+
+/* Logo image fallback styling */
+.navbar__logo {
+  width: 34px !important;
+  height: 34px !important;
+  filter: drop-shadow(0 2px 6px rgba(123, 44, 191, 0.4));
+  transition: all 0.3s ease;
+}
+
+.navbar__logo:hover {
+  filter: drop-shadow(0 4px 12px rgba(123, 44, 191, 0.6)) brightness(1.1);
+  transform: rotate(-5deg) scale(1.05);
+}
+
+/* Nav links */
+.navbar__item {
+  margin-left: 1.25rem;
+}
+
+.navbar__link {
+  color: var(--ifm-font-color-base) !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  padding: 0.5rem 1rem !important;
+  border-radius: 10px;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  background: rgba(123, 44, 191, 0.08) !important;
+  color: var(--ifm-color-primary) !important;
+  box-shadow: 0 4px 12px rgba(123, 44, 191, 0.1);
+  transform: translateY(-1px);
+}
+
+[data-theme='dark'] .navbar__link:hover,
+[data-theme='dark'] .navbar__link--active {
+  background: rgba(199, 125, 255, 0.12) !important;
+  color: #c77dff !important;
+  box-shadow: 0 4px 12px rgba(199, 125, 255, 0.15);
+}
+
+/* Social icons row */
+.navbar__link[href*="youtube"],
+.navbar__link[href*="twitter"],
+.navbar__link[href*="facebook"],
+.navbar__link[href*="linkedin"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Mobile hamburger */
+.navbar__toggle {
+  border-radius: 10px !important;
+  padding: 0.6rem !important;
+  border: 1px solid rgba(123, 44, 191, 0.2) !important;
+  background: rgba(255, 255, 255, 0.6) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar__toggle:hover {
+  background: rgba(123, 44, 191, 0.12) !important;
+  border-color: rgba(123, 44, 191, 0.4) !important;
+  transform: scale(1.05);
+}
+
+[data-theme='dark'] .navbar__toggle {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(199, 125, 255, 0.2) !important;
+}
+
+/* Navbar search (if present) */
+.navbar__search {
+  margin-left: 1rem;
+}
+
+.navbar__search button {
+  background: rgba(255, 255, 255, 0.5) !important;
+  border-radius: 10px !important;
+  color: var(--ifm-font-color-base) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar__search button:hover {
+  background: rgba(123, 44, 191, 0.15) !important;
+  color: var(--ifm-color-primary) !important;
+}
+
+/* Mobile drawer overlay */
+.navbar__mobile-sidebar {
+  background: linear-gradient(180deg, #faf8f5 0%, #f3efe6 100%) !important;
+  border-right: 1px solid rgba(123, 44, 191, 0.1) !important;
+}
+
+[data-theme='dark'] .navbar__mobile-sidebar {
+  background: linear-gradient(180deg, #1a1b26 0%, #14151f 100%) !important;
+  border-right-color: rgba(199, 125, 255, 0.1) !important;
+}
+
+.navbar__mobile-sidebar .navbar__link {
+  color: var(--ifm-font-color-base) !important;
+  padding: 1rem !important;
+  border-bottom: 1px solid rgba(123, 44, 191, 0.05) !important;
+}
+
+/* Header scroll effect — subtle shrink */
+.navbar--fixed {
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Animated gradient underline on active links */
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7b2cbf, #d4a843);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar__link:hover::after,
+.navbar__link--active::after {
+  width: 60%;
+}
+
+/* Footer — modern look */
+.footer {
+  border-top: 1px solid rgba(123, 44, 191, 0.1) !important;
+  margin-top: auto;
+}
+
+[data-theme='dark'] .footer {
+  border-top-color: rgba(199, 125, 255, 0.1) !important;
+}
+
+/* Hero section enhancement */
+.hero__title {
+  background: linear-gradient(135deg, #1e293b 0%, #7b2cbf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800 !important;
+  letter-spacing: -1px;
+}
+
+[data-theme='dark'] .hero__title {
+  background: linear-gradient(135deg, #f1f5f9 0%, #c77dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
