@@ -62,6 +62,29 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'Chapter 16: Bridal Gajray & Accessories',
+      items: [
+        'gajray-bridal/gajra-pattern',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Chapter 17: The Handmade Business Guide',
+      items: [
+        'business-guide/pricing',
+        'business-guide/selling-and-photos',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Chapter 18: Printable Cheat Sheets',
+      items: [
+        'cheat-sheets/abbreviations',
+        'cheat-sheets/hook-yarn-sizes',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Appendices',
       items: [
         'folder-structure',

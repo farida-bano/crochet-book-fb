@@ -62,7 +62,6 @@ Used for: amigurumi centers, top-down hats, circular doilies.
 | kfb | Knit into front & back of st | +1 st, leaves small bar |
 | m1l | Lift strand between sts, knit through front | +1 st, slants left |
 | m1r | Lift strand between sts, knit through back | +1 st, slants right |
-| k2tog (decrease) | Knit 2 together | -1 st, slants right |
 
 ### Decreases
 

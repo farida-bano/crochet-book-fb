@@ -110,7 +110,7 @@ Row 1 (RS): *[Yo, insert hook in next st, yo, pull up a loop] 3 times in same st
 Row 2: dc across.
 ```
 
-### 5.33 Popcorn Stitch
+### 5.3.3 Popcorn Stitch
 
 Similar to bobble but taller and rounder.
 

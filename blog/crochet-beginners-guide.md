@@ -1,7 +1,7 @@
 ---
 title: 'Crochet Beginners Guide: Your First Steps to Hooking Success'
 date: '2026-12-10'
-author: farida-bano
+authors: farida-bano
 tags:
   - crochet
   - beginners

@@ -1,7 +1,7 @@
 ---
 title: 'Knitting for Beginners: Everything You Need to Start Your First Knitting Project'
 date: '2026-12-10'
-author: farida-bano
+authors: farida-bano
 tags:
   - knitting
   - beginners

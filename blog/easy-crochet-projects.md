@@ -1,7 +1,7 @@
 ---
 title: '10 Easy Crochet Projects for Absolute Beginners (With Step-by-Step Ideas)'
 date: '2026-12-10'
-author: farida-bano
+authors: farida-bano
 tags:
   - crochet
   - projects
